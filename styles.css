@@ -6,3 +6,46 @@ body {
     gap: 20px;
     margin-top: 50px;
 }
+button {
+    background: #3498db; 
+}
+button:hover{
+    background: #2980b9; 
+} 
+button:active{   
+    background: #1c5985;
+}
+input{
+    border: 1px solid #ccc;
+}
+input:focus{
+    border-color: #3498db; 
+    outline: none;
+}
+list:link{
+    color: #3498db;
+}
+list:visited{
+    color: #aaa;
+}
+list:hover{
+    color: #2980b9;
+}
+list:active{
+    color: #1c5985;
+}
+/* Отключённое поле */
+input:disabled {
+  background: #f0f0f0;
+  color: #aaa;
+  cursor: not-allowed;
+}
+
+/* Чекбокс */
+input[type="checkbox"] { accent-color: #3498db; }
+
+/* Кастомный чекбокс через :checked */
+input[type="checkbox"]:checked + label {
+  color: #3498db;
+  font-weight: bold;
+}
