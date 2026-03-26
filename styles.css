@@ -22,17 +22,23 @@ input:focus{
     border-color: #3498db; 
     outline: none;
 }
-list:link{
+a:link{
     color: #3498db;
 }
-list:visited{
-    color: #aaa;
+a:visited{
+    color: #333;
 }
-list:hover{
+a:hover{
     color: #2980b9;
 }
-list:active{
+a:active{
     color: #1c5985;
+}
+li:nth-child(even){
+    background-color: blue;
+}
+li:nth-child(odd){
+    background-color: purple;
 }
 /* Отключённое поле */
 input:disabled {
